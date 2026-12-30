@@ -82,9 +82,9 @@ The system contains **14 entities**:
 | 5 | `Patients` | Main Entity |
 | 6 | `Appointments` | Main Business Event / Associative Entity |
 | 7 | `Medical_Records` | Dependent Clinical Entity |
-| 8 | `8.riptions` | Clinical Entity |
+| 8 | `Prescriptions` | Clinical Entity |
 | 9 | `Medicines` | Reference / Catalog Entity |
-| 10 | `8.ription_Medicines` | Associative Entity (M:N) |
+| 10 | `Prescription_Medicines` | Associative Entity (M:N) |
 | 11 | `Services` | Reference / Catalog Entity |
 | 12 | `Invoices` | Financial Entity |
 | 13 | `Invoice_Services` | Associative Entity (M:N) |
