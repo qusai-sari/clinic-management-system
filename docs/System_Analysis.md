@@ -205,8 +205,8 @@ The system contains **14 entities**:
 - A doctor may have zero, one, or many appointments.
 - `Appointments` is a business event and resolves the conceptual many-to-many relationship between patients and doctors.
 - Appointment-specific information, including date, type, status, and reason, must be stored in `Appointments`.
-- Cancelled appointments cannot have associated `Medical_Records`, `8.riptions`, or `Invoices`.
-- No-show appointments cannot have associated `Medical_Records` or `8.riptions`.
+- Cancelled appointments cannot have associated `Medical_Records`, `Prescriptions`, or `Invoices`.
+- No-show appointments cannot have associated `Medical_Records` or `Prescriptions`.
 - A no-show appointment may have an invoice only when the clinic charges a no-show or cancellation fee.
 
 > **Note:**
